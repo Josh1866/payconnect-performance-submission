@@ -1,0 +1,7 @@
+{
+  "name": "payconnect-performance",
+  "version": "1.0.0",
+  "scripts": {
+    "perf": "k6 run performance/black-friday-load-test.js"
+  }
+}
